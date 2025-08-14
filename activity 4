@@ -1,0 +1,22 @@
+import 'dart:io';
+
+void main () {
+    print ("enter your name");
+    String? Fistname = stdin.readLineSync();
+    stdout.write ("enter ur lastname")
+    String? Fistname = stdin.readLineSync();
+    stdout.write ("enter ur email")
+    String? Fistname = stdin.readLineSync();
+    
+
+    if (name != null && name.trim().isNotEmpty && lastname != null && lastname.trim().isNotEmpty && emailAdd != null && emailAdd.trim().isNotEmpty) {
+        print ("==registration summary==");
+        print("name: ${firstname} ${lastname}");
+
+        print("email: ${emailAdd:}");
+
+    } else {
+        print ("pls provide ur name");
+
+    }
+}
